@@ -1,0 +1,13 @@
+# Exact versions the NON-model code (data, metrics, bootstrap, scripts, tests) was executed with: Python 3.12, Linux.
+# torch / transformers / sentence-transformers were NOT installed in the build sandbox (no Hugging Face access there).
+# After your first real run, freeze everything with:  python scripts/capture_env.py   (writes results/env_freeze.txt)
+numpy==2.5.4
+pandas==3.0.6
+scikit-learn==1.9.1
+scipy==1.18.1
+PyYAML==6.0.3
+tqdm==4.70.1
+matplotlib==3.11.2
+pysbd==0.3.4
+pytest==9.2.0
+nbformat==5.11.1

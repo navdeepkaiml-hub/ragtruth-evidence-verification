@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "folds": 5,
+  "bootstrap": 1000,
+  "swaps": 1999,
+  "min_positives": 100,
+  "budgets": [
+    0.1,
+    0.2
+  ],
+  "logistic_C": [
+    0.1,
+    1
+  ],
+  "depth": [
+    2,
+    4
+  ],
+  "iterations": [
+    30,
+    60,
+    90
+  ],
+  "permutation_repeats": 3
+}

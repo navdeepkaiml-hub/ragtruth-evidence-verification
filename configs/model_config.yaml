@@ -1,0 +1,10 @@
+similarity:
+  name: sentence-transformers/all-MiniLM-L6-v2
+  revision: null                    # pin to the commit hash recorded in results/predictions/*.meta.json after the first run
+  batch_size: 128
+nli:
+  name: facebook/bart-large-mnli
+  revision: null
+  batch_size: 32
+  max_length: 512                   # tokens per (premise, hypothesis) pair; premise truncated first
+  fp16: true

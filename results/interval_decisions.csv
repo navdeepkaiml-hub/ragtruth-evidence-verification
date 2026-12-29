@@ -1,0 +1,6 @@
+cohort,comparison,policy,metric,estimate,ci_low,ci_high,valid_draws,sources,criterion,excludes_zero
+all,all_unsup minus orig_unsup,ranking,ap,0.016266467684920155,0.0075517325612935102,0.025297019518580838,1000,450,pointwise paired 95% interval excludes zero,True
+all,all_unsup minus fresh_top_unsup,ranking,ap,0.016256827370284027,0.0075516333534521793,0.025291472792867035,1000,450,pointwise paired 95% interval excludes zero,True
+01_lexical,s_sim minus L1_all,ranking,ap,-0.025320654155401842,-0.033142799810300966,-0.017380540870211996,1000,450,pointwise paired 95% interval excludes zero,True
+01_lexical,s_unsup minus L1_all,ranking,ap,0.080010774319551919,0.064060886571889103,0.098291404118501749,1000,450,pointwise paired 95% interval excludes zero,True
+03_response_length,length_plus_s_unsup minus length_logistic,ranking,ap,0.047312294003298949,0.031340755323845226,0.061812730848616243,1000,450,pointwise paired 95% interval excludes zero,True

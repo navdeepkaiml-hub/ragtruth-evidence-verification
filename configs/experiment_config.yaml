@@ -1,0 +1,19 @@
+seed: 42
+evidence_selection:
+  k: 5                              # top-k evidence units per claim (MiniLM cosine); the SAME units go to the NLI model
+nli:
+  aggregation: max                  # max: score each of the k units separately and take the best; concat: one premise from the k units
+threshold:
+  criterion: f1_positive            # threshold chosen on VALIDATION claims only (positive class = hallucinated)
+abstention:
+  coverage_targets: [1.0, 0.9, 0.8, 0.7, 0.6, 0.5]   # delta chosen on validation; REALISED test coverage is always reported
+bootstrap:
+  B: 1000                           # cluster bootstrap over source_id
+  seed: 42
+  ci: 0.95
+subgroups:
+  min_positives: 100                # smaller subgroups are reported but flagged "do not interpret"
+latency:
+  n_claims: 200
+  warmup: 10
+  repeats: 5

@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "bootstrap": 1000,
+  "budgets": [
+    0.1,
+    0.2
+  ],
+  "nli_model": "facebook/bart-large-mnli",
+  "nli_revision": "d7645e127eaf1aefc7862fd59a17a5aa8558b8ce",
+  "encoder_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "max_length": 512,
+  "nli_batch": 32,
+  "max_overlap_error": 0.02,
+  "mean_overlap_error": 0.001,
+  "gpu_sources": 40,
+  "cpu_sources": 3,
+  "reps": 5,
+  "sessions": 3,
+  "batches": [
+    1,
+    8,
+    32,
+    128
+  ],
+  "cpu_batch": 8,
+  "annotation_claims": 100
+}

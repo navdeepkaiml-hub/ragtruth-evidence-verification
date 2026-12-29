@@ -1,0 +1,15 @@
+# RAGTruth preprocessing (see paper/methodology.md for the reasoning behind each choice)
+raw_dir: data/raw/RAGTruth          # official clone of https://github.com/ParticleMedia/RAGTruth (MIT licence)
+processed_dir: data/processed       # derived files; git-ignored, regenerate with scripts/prepare_data.py
+split:
+  val_frac: 0.10                    # validation is carved out of the official TRAIN split, grouped by source_id
+  seed: 42
+claims:
+  unit: sentence                    # claim unit = sentence (pysbd); labels derived from annotated character spans
+  min_overlap_chars: 1              # sentence is positive if >= this many characters overlap an annotated span
+evidence:
+  summary_window: 3                 # Summary: windows of 3 consecutive article sentences
+  review_window: 2                  # Data2txt: windows of 2 consecutive review sentences
+  max_units_per_source: 200
+filtering:
+  exclude_quality: []               # keep everything by default; e.g. [incorrect_refusal, truncated] for a sensitivity run
